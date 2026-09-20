@@ -37,6 +37,9 @@ with
 https://taxinavigator-api.onrender.com
 ```
 when making requests from Postman or any HTTP client.
+or the README's "Live API" section:
+
+**⚠️ Note: The live deployment is currently down due to hosting limits on Render's free tier. I'm actively working on a low-cost alternative and will update this link once redeployed. In the meantime, the project can be run locally — see instructions below.**
 
 ## Features
 - JWT authentication and authorization using Spring Security.
